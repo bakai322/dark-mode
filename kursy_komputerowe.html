@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>Kursy komputerowe</title>
+    <style>
+        body {
+  padding: 25px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: 25px;
+}
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background: var(--accent-color);
+  color: var(--text-color);
+  border: none;
+  cursor: pointer;
+}
+        :root {
+  --container-bg-color: white;
+  --bg-color: white;
+  --text-color: black;
+  --accent-color: blue;
+}
+
+.dark-mode {
+  --container-bg-color: #333353;
+  --bg-color: #333333;
+  --text-color: #f0f0f0;
+  --accent-color: #8ab4f8;
+}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+        body {
+  padding: 25px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+}
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+        .header-img {
+            background-image: url("klawiatura.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 160px;
+        }
+        h1 {
+            margin: -60px 0 10px;
+            font-size: 48px;
+            color: white;
+            text-shadow: 1px 1px 2px black;
+        }
+        nav {
+            background: #4a3f3f;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a, nav button {
+            background: #e5e5e5;
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 2px solid #3a3a3a;
+            text-decoration: none;
+            color: black;
+            cursor: pointer;
+        }
+        .content {
+            width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+            border: 1px dashed #aaa;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            padding: 10px;
+            border-bottom: 1px dashed #ddd;
+        }
+        th {
+            background: #f0f0f0;
+        }
+        td.center {
+            text-align: center;
+        }
+        footer {
+            background: #2f2f2f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .header-img {
+            background-image: url("klawiatura.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 160px;
+        }
+    </style>
+</head>
+<body>
+
+
+<button id="toggleBtn">Toggle dark mode</button>
+<header>
+    <div class="header-img"></div>
+    <h1>Kursy komputerowe</h1>
+</header>
+
+<nav>
+    <a href="#">Strona główna</a>
+    <button>Koszt rat</button>
+    <a href="https://www.formula1.com/en/information/drivers-hall-of-fame-michael-schumacher.7KdX5nJlTG55vR5JQSbZ21">Nasz partner</a>
+</nav>
+
+<div class="content">
+    <h2>Kursy komputerowe – programowanie</h2>
+
+    <table>
+        <tr>
+            <th>Nazwa</th>
+            <th>Liczba godzin</th>
+            <th>Cena</th>
+        </tr>
+        <tr>
+            <td>Kurs React.js</td>
+            <td class="center">220</td>
+            <td class="center">5000</td>
+        </tr>
+        <tr>
+            <td>Kurs JavaScript</td>
+            <td class="center">150</td>
+            <td class="center">3000</td>
+        </tr>
+    </table>
+
+    <h3>Adres do korespondencji</h3>
+    <ul>
+        <li>Adres: Katowice, ul. Mariacka 5</li>
+        <li>Telefon: 32 888 88 88</li>
+        <li><a href="https://www.dota2.com/home">skontaktuj się</a></li>
+    </ul>
+</div>
+
+<footer>
+    Autor strony: 000000000000
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const btn = document.getElementById("toggleBtn");
+
+  btn.addEventListener("click", function() {
+    document.body.classList.toggle("dark-mode");
+  });
+});
+</script>
+</body>
+</html>
